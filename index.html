@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons -->
+    <link href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FIX: убрал точки у классов -->
+    <div class="circle circle--purple"></div>
+    <div class="circle circle--blue"></div>
+
+    <main class="currency-converter">
+        <h1 class="currency-converter_title">Currency converter</h1>
+
+        <input
+            class="currency-converter__input"
+            placeholder="0"
+            type="number"
+            id="inputSourceCurrency"
+        >
+
+        <div class="currency-converter__select-group">
+
+            <!-- Source -->
+            <section class="currency-converter__select">
+                <img id="imageSourceCurrency" src="https://flagcdn.com/w640/us.png">
+                <!-- FIX: добавлен класс -->
+                <select id="selectSourceCurrency" class="currency-converter__select">
+                </select>
+            </section>
+
+            <button id="buttonSwap" class="currency-converter_swap-button">
+                <i class="bx bx-swap-horizontal"></i>
+            </button>
+
+            <!-- Target -->
+            <section class="currency-converter__select">
+                <img id="imageTargetCurrency" src="https://flagcdn.com/w640/kg.png">
+                <!-- FIX: добавлен класс -->
+                <select id="selectTargetCurrency" class="currency-converter__select">
+                </select>
+            </section>
+
+        </div>
+
+        <div class="currency-converter__exchange-rate">
+            <span id="exchangeRateText" class="currency-converter__exchange-rate-text">
+                <!-- FIX: KGZ → KGS -->
+                0 USD = 0 KGS
+            </span>
+        </div>
+
+        <button id="buttonConvert" class="currency-converter__convert-button">
+            Convert
+        </button>
+
+    </main>
+
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>
